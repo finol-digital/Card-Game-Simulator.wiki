@@ -1,1 +1,1 @@
-Welcome to the Card-Game-Simulator wiki!
+Card Game Simulator documentation is available at https://davidmfinol.github.io/Card-Game-Simulator/ 
