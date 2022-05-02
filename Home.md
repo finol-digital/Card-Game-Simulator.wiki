@@ -1,6 +1,7 @@
 # Card Game Simulator (CGS) Wiki
 
 This wiki is a guide to the Card Game Simulator (CGS) app. 
+
 By default, CGS comes with 3 card games:
 - Standard Playing Cards
 - Dominoes
