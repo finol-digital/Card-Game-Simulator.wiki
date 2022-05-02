@@ -1,6 +1,3 @@
-# CGS Keyboard Shortcuts
-If your CGS device has a keyboard, you can use these keyboard shortcuts.
-
 ## Main Menu
 - **Cancel**: *Esc* - Exit CGS.
 - **Horizontal**/**Vertical**: ARROWS or WASD - Navigate Main Menu buttons.
