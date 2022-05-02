@@ -2,10 +2,10 @@
 <img width="1200" alt="MainMenu-wiki" src="https://user-images.githubusercontent.com/1088474/166180361-c80c9de8-21d4-44b2-b53b-72b678b6f7a0.png">
 
 ## 1. Single-player
-Start a single-player game.
+Start a single-player game. See [Playing a Game](https://github.com/finol-digital/Card-Game-Simulator/wiki/Playing-a-Game).
 
 ## 2. Multi-player
-Join or host a multi-player game.
+Join or host a multi-player game. See [Playing a Game](https://github.com/finol-digital/Card-Game-Simulator/wiki/Playing-a-Game).
 
 ## 3. Deck Editor
 Edit decks for the selected card game.
