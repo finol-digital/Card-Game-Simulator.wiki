@@ -1,5 +1,3 @@
-Game Management is available from the Main Menu.
-
 # Selecting a Game
 The currently selected game will always appear in the middle of the Main Menu, and its name will appear below its icon.
 To select the next game, click on it, or use the right arrow key, or swipe left.
