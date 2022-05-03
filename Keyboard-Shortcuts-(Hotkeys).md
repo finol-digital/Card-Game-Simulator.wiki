@@ -32,7 +32,7 @@
 - **Filter**: *f* - Flip card face.
 - **New**: *r* - Move card.
 - **Load**: *r* - Rotate card.
-- **Save**: *t* - Toggle card rotation.
+- **Save**: *t* - Toggle card rotation, aka Tap.
 - **Submit**: *Enter* - Double-click on selected card.
 
 ## Deck Editor
