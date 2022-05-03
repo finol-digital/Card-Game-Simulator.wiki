@@ -4,8 +4,8 @@
 - **Page-Vertical/Horizontal**: *PgUp*, *PgDn*, *Home*, *End* or ZXCV - Select previous/next card game.
 - **Sort**: *q* or *j* - Select previous card game.
 - **Filter**: *f* or *\\* - Select next card game.
-- **New**: *e* or *k* - Singleplayer.
-- **Load**: *r* or *l* - Multiplayer.
+- **New**: *e* or *k* - Single-player.
+- **Load**: *r* or *l* - Multi-player.
 - **Save**: *t* or *;* - Deck Editor.
 - **FocusBack**: *\`* or *\[* - Toggle Game Management.
 - **FocusNext**: *Tab* or *\]* - Cards Explorer.
