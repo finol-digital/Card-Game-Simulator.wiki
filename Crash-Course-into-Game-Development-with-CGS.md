@@ -13,13 +13,13 @@ To create a new game on CGS, you have to first enable the Developer Mode as show
 <img width="906" alt="image" src="https://user-images.githubusercontent.com/1845810/166446723-dc7f9eaf-b3a7-4cce-9679-962f20273a4b.png">
 Most of the items here are self-explanatory, we would still like to add some details about some of it:
 
-## Card Sizes:
+## Card Sizes
 CGS uses a resolution depth of 100PPI, that means that a 100x100px card makes up a 1x1in card. Note that most graphic software use a printing standard of 300DPI.
 To have your cards shown correctly, a simple division of both the width and height of your card images by a factor of a 100 will do. For example, the following card is 429x600px; which will translates to 4.29x6in for CGS.
 
 ![image](https://user-images.githubusercontent.com/1845810/166447858-5933c51b-f62e-40c1-b07d-786354771d6f.png)
 
-## The Playmat:
+## The Playmat
 By Default, the Playmat size is 3600x3600px. Anything lower than that will stretch to fit that size; you can change the playmat size to fit your image better by changing it in the Game.json configuration file, more on that later (here).
 
 Once you are done creating your game, it's probably time to import your cards!
