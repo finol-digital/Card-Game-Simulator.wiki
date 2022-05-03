@@ -22,7 +22,10 @@ Once you are done creating your game, it's probably time to import your cards!
 # Importing Cards and Sets:
 Once your game is created, it will show up in CGS with the other games. Navigate to it and select 'Explore Cards' at the bottom-left of your screen.
 On the next screen, you will see all of the cards you have uploaded to your game. For now, it should be empty, so go ahead and click on the + sign at the bottom-left of the screen. You should now be greeted by this:
-<img width="392" alt="image" src="https://user-images.githubusercontent.com/1845810/166448863-2b6ed4c1-9fb9-42c0-9b67-15452b43bc3e.png">
+
+<img width="392" alt="image" src="https://user-images.githubusercontent.com/1845810/166448863-2b6ed4c1-9fb9-42c0-9b67-15452b43bc3e.png"/>
+
+
 This is of course, pretty self-explanatory. For the purpose of this tutorial, we will assume we have a few cards ready to upload. It will be easier to upload them as a set rather than one by one.
 It is important to note that your future players will be able to filter theirs cards by "sets" in the deck builder. For this reason, do not put random names for your sets as you will eventually use them.
 To group a set of cards in a 'set', put them all in the same folder; and give that folder the name you want your Set to be called. For example, if I am making a Starter Set and a 'Breaking Dawn Expansion Pack', I will create two folders named 'Starter Pack' and 'Breaking Dawn Expansion Pack" and put the necessary card images in these folder. All you have left to do now is to to import each set by uploading each folder at a time.
