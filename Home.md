@@ -31,7 +31,7 @@ Edit decks for the selected card game. See [Deck Editor](https://github.com/fino
 Explore cards for the selected card game. See [Cards Explorer](https://github.com/finol-digital/Card-Game-Simulator/wiki/Cards-Explorer).
 
 ## 5. Game Management
-Download, Sync, Delete, or Share custom card games. You can also Create and Edit custom card games if you have enabled Developer Mode in the Settings. See [Game Management](https://github.com/finol-digital/Card-Game-Simulator/wiki/Game-Management).
+Select a card game, or click the currently selected card game to access the Game Developer Bar. See [Game Management](https://github.com/finol-digital/Card-Game-Simulator/wiki/Game-Management).
 
 ## 6. Settings
 Settings like Framerate, Resolution, Developer Mode, etc. See [Settings](https://github.com/finol-digital/Card-Game-Simulator/wiki/Settings).
