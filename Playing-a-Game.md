@@ -1,1 +1,1 @@
-TODO
+Stay Tuned for details on Playing a Game on CGS!
