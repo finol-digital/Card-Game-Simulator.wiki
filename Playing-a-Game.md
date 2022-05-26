@@ -6,6 +6,6 @@ To play a game, you interact with cards, stacks, dice, and tokens as if they wer
 
 TBD
 
-# Playing Online
+# Playing Online / Multi-player
 
 TBD
