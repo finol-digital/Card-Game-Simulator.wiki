@@ -18,7 +18,7 @@ Click the Game List button to see a list of officially supported games.
 Those games will also have a CGS Deep Links, meaning you can click on those links to get direct access to those games.
 Using Deep Links is the recommended method for downloading games.
 However, you can also use the CGS AutoUpdate Urls. 
-For details on the CGS AutoUpdate Url, see Advanced Game Creation.
+For details on the CGS AutoUpdate Url, see [Crash Course into Game Development with CGS](https://github.com/finol-digital/Card-Game-Simulator/wiki/Crash-Course-into-Game-Development-with-CGS).
 
 ### b. CGS AutoUpdate Url Input
 You may manually type in the CGS AutoUpdate Url.
@@ -44,4 +44,4 @@ Share a Deep Link to the currently selected card game, so that other people can 
 On Android and iOS, this will use the native sharing system.
 On PCs, this will copy the link to the clipboard.
 Note that this only works if the CGS AutoUpdate Url has been set by the developer of the currently selected card game.
-For details on the CGS AutoUpdate Url, see Advanced Game Creation.
+For details on the CGS AutoUpdate Url, see [Crash Course into Game Development with CGS](https://github.com/finol-digital/Card-Game-Simulator/wiki/Crash-Course-into-Game-Development-with-CGS).
