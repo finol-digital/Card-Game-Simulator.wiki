@@ -9,7 +9,7 @@
 - **Save**: *t* or *;* - Deck Editor.
 - **FocusBack**: *\`* or *\[* - Toggle Game Management.
 - **FocusNext**: *Tab* or *\]* - Cards Explorer.
-- **Option**: *Delete* or *Backspace* - Settings.
+- **Option**: *Delete* or *Backspace* - Global Settings.
 - **Submit**: *Enter* - Click on selected button.
 
 ## Play Mode
@@ -112,7 +112,7 @@
 - **Option**: *Delete* - Clear.
 - **Submit**: *Enter* - Search!
 
-## Settings
+## Global Settings
 - **Cancel**: *Esc* - Back to Main Menu.
 - **Horizontal**/**Vertical**: ARROWS or WASD - Navigate Settings buttons.
 - **PageVertical**: *PgUp*, *PgDn* - Move the scrollbar.
