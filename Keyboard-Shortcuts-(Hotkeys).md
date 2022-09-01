@@ -77,7 +77,10 @@
 
 ## Play Settings Menu
 - **Cancel**: *Esc* - Cancel.
-- **New**: *e* - Launch web browser and go to the rules url.
+- **Horizontal**/**Vertical**: ARROWS or WASD - Navigate Settings buttons.
+- **PageVertical**: *PgUp*, *PgDn* - Move the scrollbar.
+- **Option**: *Delete* - Launch web browser and go to the rules url.
+- **Submit**: *Enter* - Click on selected button.
 
 ## Deck Load Menu
 - **Cancel**: *Esc* - Cancel.
