@@ -17,7 +17,7 @@
 - **Horizontal**: *left*, *right* - Rotate PlayMat 90 degrees.
 - **Page-Vertical/Horizontal**: ZXCV - Zoom/Rotate or Pan PlayMat.
 - **Sort**: *q* - Toggle Zoom/Rotate or Pan PlayMat.
-- **New**: *e* - View rules for current game online.
+- **New**: *e* - Brings up the Play Settings Menu.
 - **Load**: *r* - Brings up the Deck Load Menu.
 - **Filter**: *f* - Brings up the Card Search/Filter Menu.
 - **Save**: *t* - Create dice.
@@ -74,6 +74,10 @@
 - **FocusNext**: *Tab* - Focuses keyboard to the password input field.
 - **New**: *e* - Host new session.
 - **Submit**: *Enter* - Join selected session.
+
+## Play Settings Menu
+- **Cancel**: *Esc* - Cancel.
+- **New**: *e* - Launch web browser and go to the rules url.
 
 ## Deck Load Menu
 - **Cancel**: *Esc* - Cancel.
