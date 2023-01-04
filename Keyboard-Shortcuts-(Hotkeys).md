@@ -70,8 +70,7 @@
 - **Vertical**: *down*, *up* - Scroll through sessions.
 - **PageHorizontal**: *Home*, *End* - Toggle between LAN and Internet.
 - **PageVertical**: *PgUp*, *PgDn* - Move the scrollbar.
-- **FocusBack**: *\`* - Focuses keyboard to the IP text input field.
-- **FocusNext**: *Tab* - Focuses keyboard to the password input field.
+- **FocusNext**: *Tab* - Focuses keyboard to the IP text input field.
 - **New**: *e* - Host new session.
 - **Submit**: *Enter* - Join selected session.
 
