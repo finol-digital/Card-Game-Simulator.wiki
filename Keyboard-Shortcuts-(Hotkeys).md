@@ -9,7 +9,7 @@
 - **Save**: *t* or *;* - Deck Editor.
 - **FocusBack**: *\`* or *\[* - Toggle Game Management.
 - **FocusNext**: *Tab* or *\]* - Cards Explorer.
-- **Option**: *Delete* or *Left Control* - Global Settings.
+- **Option**: *Delete* or *Left Ctrl* - Global Settings.
 - **Submit**: *Enter* - Click on selected button.
 
 ## Play Mode
