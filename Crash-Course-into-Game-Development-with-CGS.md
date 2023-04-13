@@ -1,8 +1,5 @@
 One of the main features of CGS is the Developer mode, which allows you to create or port your favorite Card Games and play them on CGS solo, or with friends thanks to the multiplayer features.
 
-# CGS Core Concept
-A custom game in CGS is a specification for a collection of information about a card game. This information primarily includes sets of cards and a definition of what properties those cards have. Ancillary information can include decks and boards to use with the game. See below for the full specification.
-
 # Enabling Developer Mode
 In the Setting Menu of CGS, Check 'Enabling Developer Mode'. It's as easy as that! To check that everything is working correctly; go back to the Main Menu and click on any game, you should now see the developer bar on top of the Game Icon:
 
