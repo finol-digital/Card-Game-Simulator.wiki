@@ -46,11 +46,15 @@ To change the game name, card size and playmat size, we will have to work with t
 
 ## Manual Method
 You can simply share your game by sending your game folder to a friend, and having them put it in their Game Directory. Please not that you will need to do this every time you update the game, add cards etc. This method is supposed to be used for quick playtesting purposes with a playtester, or to playtest it by yourself by playing the game on two different machines simultaneously.
+To help with this, CGS will create a .zip file when you click the "Share" button for your game.
+You can then import this .zip file using the "Import" button.
 
 ## Cloud Method
 
 ### CGS AutoUpdate Url
 If you are a software developer, you may know how to upload your game files to a web server. If you do, you may set the CGS AutoUpdate Url to point to the files you have uploaded.
+
+If you are not a software developer, one recommendation would be to use Google Drive.
 
 ### CGS Deep Link
 Once you have set a CGS AutoUpdate Url for your game, it is possible to create and share deep links with the [Game Developer Bar's Share functionality](https://github.com/finol-digital/Card-Game-Simulator/wiki/Game-Management#4-share).
