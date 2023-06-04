@@ -17,13 +17,14 @@
 - **Horizontal**: *left*, *right* - Rotate PlayMat 90 degrees.
 - **Page-Vertical/Horizontal**: ZXCV - Zoom/Rotate or Pan PlayMat.
 - **Sort**: *q* - Toggle Zoom/Rotate or Pan PlayMat.
-- **New**: *e* - Brings up the Play Settings Menu.
-- **Load**: *r* - Brings up the Deck Load Menu.
+- **Option**: *Delete* - Toggle the Play Mode Menu.
+- **Sort**: *q* - Brings up the Play Settings Menu.
+- **New**: *e* - Brings up the Deck Load Menu.
+- **Load**: *r* - Create die.
 - **Filter**: *f* - Brings up the Card Search/Filter Menu.
-- **Save**: *t* - Create dice.
+- **Save**: *t* - Create Token.
 - **FocusNext**: *Tab* or *\]* - Show/Hide Hand.
 - **FocusBack**: *\`* - Draw.
-- **Option**: *Delete* - Toggle the Play Mode Menu.
 
 ## Card Viewer
 - **Cancel**: *Esc* - Hide the Card Viewer.
