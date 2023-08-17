@@ -11,7 +11,7 @@ The Standard Playing Cards is the first game that is selected by default, and yo
 
 a) [Playing a Game](https://github.com/finol-digital/Card-Game-Simulator/wiki/Playing-a-Game) using the Standard Playing Cards.
 
-b) Using [Game Management](https://github.com/finol-digital/Card-Game-Simulator/wiki/Game-Management) to select a different game.
+b) Using [Games Management](https://github.com/finol-digital/Card-Game-Simulator/wiki/Games-Management) to select a different game.
 
 *Either way, it helps to first get familiar with the CGS Main Menu.*
 
@@ -30,8 +30,8 @@ Edit decks for the selected card game. See [Deck Editor](https://github.com/fino
 ## 4. Cards Explorer
 Explore cards for the selected card game. See [Cards Explorer](https://github.com/finol-digital/Card-Game-Simulator/wiki/Cards-Explorer).
 
-## 5. Game Management
-Select a card game, or click the currently selected card game to access the Game Developer Bar. See [Game Management](https://github.com/finol-digital/Card-Game-Simulator/wiki/Game-Management).
+## 5. Games Management
+Select a card game, or click the currently selected card game to access the Game Developer Bar. See [Games Management](https://github.com/finol-digital/Card-Game-Simulator/wiki/Games-Management).
 
 ## 6. Global Settings
 Settings like Framerate, Resolution, Developer Mode, etc. See [Global Settings](https://github.com/finol-digital/Card-Game-Simulator/wiki/Global-Settings).
