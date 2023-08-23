@@ -7,7 +7,7 @@
 - **New**: *e* or *k* - Single-player.
 - **Load**: *r* or *l* - Multi-player.
 - **Save**: *t* or *;* - Deck Editor.
-- **FocusBack**: *\`* or *\[* - Toggle Game Management.
+- **FocusBack**: *\`* or *\[* - Brings up the Games Management Menu.
 - **FocusNext**: *Tab* or *\]* - Cards Explorer.
 - **Option**: *Delete* or *Left Alt* - Global Settings.
 - **Submit**: *Enter* - Click on selected button.
@@ -111,6 +111,10 @@
 - **New**: *e* - Toggles selected enum value.
 - **Option**: *Delete* - Clear.
 - **Submit**: *Enter* - Search!
+
+## Games Management Menu
+- **Cancel**: *Esc* - Cancel.
+
 
 ## Global Settings
 - **Cancel**: *Esc* - Back to Main Menu.
