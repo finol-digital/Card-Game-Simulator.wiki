@@ -1,7 +1,7 @@
 One of the main features of CGS is the Developer mode, which allows you to create or port your favorite Card Games and play them on CGS solo, or with friends thanks to the multiplayer features.
 
 # Enabling Developer Mode
-In the Setting Menu of CGS, Check 'Enabling Developer Mode'. It's as easy as that! To check that everything is working correctly; go back to the Main Menu and click on any game, you should now see the developer bar on top of the Game Icon:
+In the Global Settings Menu of CGS, Check 'Developer Mode'. It's as easy as that! To check that everything is working correctly; go back to the Main Menu and click on any game, you should now see the Games Management Menu:
 
 <img width="263" alt="image" src="https://user-images.githubusercontent.com/1845810/166446123-53d7f591-74de-4acb-84d2-a145045828fe.png">
 
@@ -57,7 +57,7 @@ If you are a software developer, you may know how to upload your game files to a
 If you are not a software developer, one recommendation would be to use Google Drive.
 
 ### CGS Deep Link
-Once you have set a CGS AutoUpdate Url for your game, it is possible to create and share deep links with the [Game Developer Bar's Share functionality](https://github.com/finol-digital/Card-Game-Simulator/wiki/Game-Management#4-share).
+Once you have set a CGS AutoUpdate Url for your game, it is possible to create and share deep links with the [Games Management Menu's Share functionality](https://github.com/finol-digital/Card-Game-Simulator/wiki/Games-Management#4-share).
 
 # Conclusion
 That's all you need to know to get you started on Game Creation on CGS! For more in-depth Game Development, see [Advanced Game Creation](https://www.cardgamesimulator.com/custom.html). Contrarily to what the name implies, it's not that difficult!
