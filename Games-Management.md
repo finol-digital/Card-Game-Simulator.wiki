@@ -3,8 +3,8 @@ The currently selected game will always appear in the middle of the Main Menu, a
 To select the next game, click on it, or use the right arrow key, or swipe left.
 To select the previous game, click on it, or use the left arrow key, or swipe right.
 
-# The Game Developer Bar
-You can access the game developer bar by clicking on the currently selected game:
+# The Games Management Menu
+You can access the Games Management Menu by clicking on the currently selected game:
 
 <img width="1187" alt="GameManagement-wiki" src="https://user-images.githubusercontent.com/1088474/166491202-c712eef9-6d7a-4ed4-86e5-e12fa80c2a4c.png">
 
