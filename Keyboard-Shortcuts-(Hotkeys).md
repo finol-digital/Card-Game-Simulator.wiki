@@ -114,7 +114,11 @@
 
 ## Games Management Menu
 - **Cancel**: *Esc* - Cancel.
-
+- **New**: *e* - Create New.
+- **Load**: *r* - Import.
+- **Save**: *t* - Share.
+- **Option**: *Delete* - Delete.
+- **Submit**: *Enter* - Sync.
 
 ## Global Settings
 - **Cancel**: *Esc* - Back to Main Menu.
