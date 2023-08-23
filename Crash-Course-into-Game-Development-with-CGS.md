@@ -60,4 +60,4 @@ If you are not a software developer, one recommendation would be to use Google D
 Once you have set a CGS AutoUpdate Url for your game, it is possible to create and share deep links with the [Games Management Menu's Share functionality](https://github.com/finol-digital/Card-Game-Simulator/wiki/Games-Management#4-share).
 
 # Conclusion
-That's all you need to know to get you started on Game Creation on CGS! For more in-depth Game Development, see [Advanced Game Creation](https://www.cardgamesimulator.com/custom.html). Contrarily to what the name implies, it's not that difficult!
+That's all you need to know to get you started on Game Creation on CGS! For more in-depth Game Development, see [the CGS Custom Card Game Developer Docs](https://www.cardgamesimulator.com/custom.html).
