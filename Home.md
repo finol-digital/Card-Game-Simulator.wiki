@@ -31,7 +31,7 @@ Edit decks for the selected card game. See [Deck Editor](https://github.com/fino
 Explore cards for the selected card game. See [Cards Explorer](https://github.com/finol-digital/Card-Game-Simulator/wiki/Cards-Explorer).
 
 ## 5. Games Management
-Select a card game, or click the currently selected card game to access the Game Developer Bar. See [Games Management](https://github.com/finol-digital/Card-Game-Simulator/wiki/Games-Management).
+Select a card game, or click the currently selected card game to access the Games Management Menu. See [Games Management](https://github.com/finol-digital/Card-Game-Simulator/wiki/Games-Management).
 
 ## 6. Global Settings
 Settings like Framerate, Resolution, Developer Mode, etc. See [Global Settings](https://github.com/finol-digital/Card-Game-Simulator/wiki/Global-Settings).
