@@ -2,9 +2,11 @@ One of the main features of CGS is the Developer mode, which allows you to creat
 
 # Enabling Developer Mode
 In the Global Settings Menu of CGS, Check 'Developer Mode'. It's as easy as that!
+To confirm, check that the "New" button is now enabled on the Games Management Menu:
+<img width="1172" alt="image" src="https://github.com/finol-digital/Card-Game-Simulator/assets/1088474/5c52879f-6ef9-4a39-9f87-8d191ba06783">
 
 # Creating a new game
-To create a new game on CGS, you have to first enable the Developer Mode as shown previously. Once you do, click on the "+" button on the Developer bar, which will take you to the Game Creation Screen:
+To create a new game on CGS, you have to first enable the Developer Mode as shown previously. Once you do, click on the "New" button of the Games Management Menu, which will take you to the Game Creation Menu:
 <img width="906" alt="image" src="https://user-images.githubusercontent.com/1845810/166446723-dc7f9eaf-b3a7-4cce-9679-962f20273a4b.png">
 Most of the items here are self-explanatory, we would still like to add some details about some of it:
 
