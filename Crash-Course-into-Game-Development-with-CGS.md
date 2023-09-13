@@ -1,9 +1,7 @@
 One of the main features of CGS is the Developer mode, which allows you to create or port your favorite Card Games and play them on CGS solo, or with friends thanks to the multiplayer features.
 
 # Enabling Developer Mode
-In the Global Settings Menu of CGS, Check 'Developer Mode'. It's as easy as that! To check that everything is working correctly; go back to the Main Menu and click on any game, you should now see the Games Management Menu:
-
-<img width="263" alt="image" src="https://user-images.githubusercontent.com/1845810/166446123-53d7f591-74de-4acb-84d2-a145045828fe.png">
+In the Global Settings Menu of CGS, Check 'Developer Mode'. It's as easy as that!
 
 # Creating a new game
 To create a new game on CGS, you have to first enable the Developer Mode as shown previously. Once you do, click on the "+" button on the Developer bar, which will take you to the Game Creation Screen:
