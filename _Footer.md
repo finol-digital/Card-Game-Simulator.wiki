@@ -2,4 +2,4 @@
 
 [CGS Website](https://www.cardgamesimulator.com/)
 
-[CGS Deep Link](https://cgs.link/standard)
+[CGS Games Website](https://cgs.games/)
