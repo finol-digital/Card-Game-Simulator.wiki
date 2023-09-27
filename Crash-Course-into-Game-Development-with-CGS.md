@@ -56,8 +56,10 @@ If you are a software developer, you may know how to upload your game files to a
 
 If you are not a software developer, one recommendation would be to use Google Drive.
 
-### CGS Deep Link
-Once you have set a CGS AutoUpdate Url for your game, it is possible to create and share deep links with the [Games Management Menu's Share functionality](https://github.com/finol-digital/Card-Game-Simulator/wiki/Games-Management#4-share).
+### CGS Games Link
+It is possible to create shareabe ZIP files with the [Games Management Menu's Share functionality](https://github.com/finol-digital/Card-Game-Simulator/wiki/Games-Management#4-share).
+
+The [CGS Games website](https://cgs.games) will help with sharing this zip file.
 
 # Conclusion
 That's all you need to know to get you started on Game Creation on CGS! For more in-depth Game Development, see [the CGS Custom Card Game Developer Docs](https://www.cardgamesimulator.com/custom.html).
