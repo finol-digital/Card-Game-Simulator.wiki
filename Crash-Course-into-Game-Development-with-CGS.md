@@ -57,7 +57,7 @@ If you are a software developer, you may know how to upload your game files to a
 If you are not a software developer, one recommendation would be to use Google Drive.
 
 ### CGS Games Link
-It is possible to create shareabe ZIP files with the [Games Management Menu's Share functionality](https://github.com/finol-digital/Card-Game-Simulator/wiki/Games-Management#4-share).
+It is possible to create shareable ZIP files with the [Games Management Menu's Share functionality](https://github.com/finol-digital/Card-Game-Simulator/wiki/Games-Management#4-share).
 
 The [CGS Games website](https://cgs.games) will help with sharing this zip file.
 
