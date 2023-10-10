@@ -45,9 +45,9 @@ To change the game name, card size and playmat size, we will have to work with t
 # Sharing your Game
 
 ## Manual Method
-You can simply share your game by sending your game folder to a friend, and having them put it in their Game Directory. Please not that you will need to do this every time you update the game, add cards etc. This method is supposed to be used for quick playtesting purposes with a playtester, or to playtest it by yourself by playing the game on two different machines simultaneously.
-To help with this, CGS will create a .zip file when you click the "Share" button for your game.
-You can then import this .zip file using the "Import" button.
+You can simply share your game by sending your game folder to a friend, and having them put it in their Game Directory. Please note that you will need to do this every time you update the game, add cards etc. This method is supposed to be used for quick playtesting purposes with a playtester, or to playtest it by yourself by playing the game on two different machines simultaneously.
+
+To help with this, CGS will create a .zip file when you click the "Share" button for your game. You can then import this .zip file using the "Import" button.
 
 ## Cloud Method
 
