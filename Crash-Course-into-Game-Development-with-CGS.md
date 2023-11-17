@@ -1,14 +1,21 @@
 One of the main features of CGS is the Developer mode, which allows you to create or port your favorite Card Games and play them on CGS solo, or with friends thanks to the multiplayer features.
 
 # Enabling Developer Mode
-In the Global Settings Menu of CGS, Check 'Developer Mode'. It's as easy as that!
-To confirm, check that the "New" button is now enabled on the Games Management Menu:
-<img width="1172" alt="image" src="https://github.com/finol-digital/Card-Game-Simulator/assets/1088474/5c52879f-6ef9-4a39-9f87-8d191ba06783">
+In the Global Settings Menu of CGS, check the 'Developer Mode' option:
+<img width="1200" alt="GlobalSettings-DeveloperMode" src="https://github.com/finol-digital/Card-Game-Simulator/assets/1088474/73234a05-dba7-4932-ad80-75085c33cc0b">
+
+It's as easy as that!
 
 # Creating a new game
-To create a new game on CGS, you have to first enable the Developer Mode as shown previously. Once you do, click on the "New" button of the Games Management Menu, which will take you to the Game Creation Menu:
+To create a new game on CGS, first ensure that the Developer Mode is enabled as shown previously.
+
+Then go back to the Main Menu and select the center card to open the Games Management Menu:
+<img width="1172" alt="image" src="https://github.com/finol-digital/Card-Game-Simulator/assets/1088474/5c52879f-6ef9-4a39-9f87-8d191ba06783">
+
+Once you do, click on the "New" button of the Games Management Menu, which will take you to the Game Creation Menu:
 <img width="906" alt="image" src="https://user-images.githubusercontent.com/1845810/166446723-dc7f9eaf-b3a7-4cce-9679-962f20273a4b.png">
-Most of the items here are self-explanatory, we would still like to add some details about some of it:
+
+While most of the items here are self-explanatory, we would still like to add some details:
 
 ## Card Sizes
 CGS uses a resolution depth of 100PPI, that means that a 100x100px card makes up a 1x1in card. Note that most graphic software use a printing standard of 300DPI.
@@ -32,7 +39,7 @@ This is of course, pretty self-explanatory. For the purpose of this tutorial, we
 It is important to note that your future players will be able to filter theirs cards by "sets" in the deck builder. For this reason, do not put random names for your sets as you will eventually use them.
 To group a set of cards in a 'set', put them all in the same folder; and give that folder the name you want your Set to be called. For example, if I am making a Starter Set and a 'Breaking Dawn Expansion Pack', I will create two folders named 'Starter Pack' and 'Breaking Dawn Expansion Pack" and put the necessary card images in these folder. All you have left to do now is to to import each set by uploading each folder at a time.
 
-# Game Directory
+# Games Directory
 As a side note, the game you just created are all stored within the persistent games data directory. The location of this persistent data directory varies depending on platform. Some examples include:
 * Android: /Data/Data/com.finoldigital.cardgamesim/files/games/
 * Mac: ~/Library/Containers/com.finoldigital.CardGameSimulator/Data/Library/Application Support/com.finoldigital.CardGameSimulator/games
@@ -45,7 +52,7 @@ To change the game name, card size and playmat size, we will have to work with t
 # Sharing your Game
 
 ## Manual Method
-You can simply share your game by sending your game folder to a friend, and having them put it in their Game Directory. Please note that you will need to do this every time you update the game, add cards etc. This method is supposed to be used for quick playtesting purposes with a playtester, or to playtest it by yourself by playing the game on two different machines simultaneously.
+You can simply share your game by sending your game folder to a friend, and having them put it in their Games Directory. Please note that you will need to do this every time you update the game, add cards etc. This method is supposed to be used for quick playtesting purposes with a playtester, or to playtest it by yourself by playing the game on two different machines simultaneously.
 
 To help with this, CGS will create a .zip file when you click the "Share" button for your game. You can then import this .zip file using the "Import" button.
 
