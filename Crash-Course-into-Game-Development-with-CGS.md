@@ -24,7 +24,7 @@ To have your cards shown correctly, a simple division of both the width and heig
 ![image](https://user-images.githubusercontent.com/1845810/166447858-5933c51b-f62e-40c1-b07d-786354771d6f.png)
 
 ## The Playmat
-By Default, the Playmat size is 3600x3600px. Anything lower than that will stretch to fit that size; you can change the playmat size to fit your image better by changing it in the Game.json configuration file, more on that later (here).
+By Default, the Playmat size is 3600x3600px. Anything lower than that will stretch to fit that size; you can change the playmat size to fit your image better by changing it in the CardGameDef.json file, more on that later (here).
 
 Once you are done creating your game, it's probably time to import your cards!
 
