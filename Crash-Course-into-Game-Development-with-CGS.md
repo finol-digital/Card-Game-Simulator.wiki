@@ -42,12 +42,12 @@ To group a set of cards in a 'set', put them all in the same folder; and give th
 As a side note, the game you just created are all stored within the persistent games data directory. The location of this persistent data directory varies depending on platform. Some examples include:
 * Android: /Data/Data/com.finoldigital.cardgamesim/files/games/
 * Mac: ~/Library/Containers/com.finoldigital.CardGameSimulator/Data/Library/Application Support/com.finoldigital.CardGameSimulator/games
-* Windows (Steam): C:\Users\{user}\AppData\LocalLow\Finol Digital LLC\Card Game Simulator\games
-* Windows UWP (Microsoft Store): C:\Users\{user}>\AppData\Local\Packages\FinolDigitalLLC.CardGameSimulator_499qk536pdy94\LocalState\games
+* Windows (Steam): C:\Users\\{user}\AppData\LocalLow\Finol Digital LLC\Card Game Simulator\games
+* Windows UWP (Microsoft Store): C:\Users\\{user}\AppData\Local\Packages\FinolDigitalLLC.CardGameSimulator_499qk536pdy94\LocalState\games
 
 You cannot yet Edit the parameters you set when Creating a game from within the application. You can however browse to the Game Folder on your machine and change them manually by overwriting the necessary files: "Cardback.png; Playmat.png". You can also change an individual Card Art by Browsing to the Sets/[Set:Name] directory and replacing the old image with the new one.
 
-To change the game name, card size and playmat size, we will have to work with the Game.Json file, which we will do in a later tutorial.
+To change the game name, card size and playmat size, we will have to work with the CardGameDef.json file, which we will do in a later tutorial.
 
 # Sharing your Game
 
