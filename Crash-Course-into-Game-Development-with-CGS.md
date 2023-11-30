@@ -61,7 +61,10 @@ To help with this, CGS will create a .zip file when you click the "Share" button
 ### CGS AutoUpdate Url
 If you are a software developer, you may know how to upload your game files to a web server. If you do, you may set the CGS AutoUpdate Url to point to the files you have uploaded.
 
-If you are not a software developer, one recommendation would be to use Google Drive.
+One option is to use Google Drive:
+1. Create a shared folder in Google Drive which is accessible to the public
+1. Upload all the files from `{games-directory}/{your-game}` to that folder
+1. Edit the `{your-game}.json` in Google Drive by adding `"autoUpdateUrl": "<link-to-export>",` to it
 
 ### CGS Games Link
 It is possible to create shareable ZIP files with the [Games Management Menu's Share functionality](https://github.com/finol-digital/Card-Game-Simulator/wiki/Games-Management#4-share).
