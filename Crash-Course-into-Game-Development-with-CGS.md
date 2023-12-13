@@ -67,7 +67,7 @@ If you don't have access to a web server, one option is to use Google Drive:
 1. Edit the `{your-game}.json` in Google Drive by adding `"autoUpdateUrl": "<link-to-export>",` to it
 
 ### CGS Games Link
-You can upload your game to [the CGS Games website](https://cgs.games).
+After you have set up your CGS AutoUpdate Url, you can then upload your game to [the CGS Games website](https://cgs.games).
 
 # Conclusion
 That's all you need to know to get you started on Game Creation on CGS! For more in-depth Game Development, see [the CGS Custom Card Game Developer Docs](https://www.cardgamesimulator.com/custom.html).
