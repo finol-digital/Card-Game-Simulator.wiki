@@ -73,5 +73,7 @@ Another option is to use GitHub, and you can refer to [more examples here](https
 ### CGS Games Link
 After you have set up your CGS AutoUpdate Url, you can then upload your game to [the CGS Games website](https://cgs.games).
 
+NOTE: CORS errors will prevent using an AutoUpdateUrl that do not have CORS set like `https://drive.google.com`, so the CGS games website provides an API proxy for this use case. For example, if your AutoUpdateUrl would be `https://drive.google.com/uc?export=download&id=15F161XnBSoJzaYjmSrV5zI8D3OlPxZsY`, you can instead use `https://cgs.games/api/proxy/drive.google.com/uc?export=download&id=15F161XnBSoJzaYjmSrV5zI8D3OlPxZsY`.
+
 # Conclusion
 That's all you need to know to get you started on Game Creation on CGS! For more in-depth Game Development, see [the CGS Custom Card Game Developer Docs](https://www.cardgamesimulator.com/custom.html).
