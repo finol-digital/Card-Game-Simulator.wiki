@@ -1,5 +1,5 @@
 # Selecting a Game
-The currently selected game will always appear in the middle of the Main Menu, and its name will appear below its icon.
+The currently selected game will always appear in the middle of the Main Menu.
 To select the next game, click on it, or use the right arrow key, or swipe left.
 To select the previous game, click on it, or use the left arrow key, or swipe right.
 
