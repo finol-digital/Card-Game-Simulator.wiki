@@ -43,5 +43,5 @@ When searching/filtering cards, only show the first card with a given name and h
 ## 8. Developer Mode
 Create and Share. See [Crash Course into Game Development with CGS](https://github.com/finol-digital/Card-Game-Simulator/wiki/Crash-Course-into-Game-Development-with-CGS).
 
-## 9. CGS Website
+## 9. Website
 Go to the CGS website. This is useful for getting more information about CGS. For example, this wiki can be found from the CGS website.
