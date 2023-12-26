@@ -11,6 +11,8 @@ The Standard Playing Cards is the first game that is selected by default, and yo
 
 a) [Playing a Game](https://github.com/finol-digital/Card-Game-Simulator/wiki/Playing-a-Game) using the Standard Playing Cards.
 
+OR
+
 b) Using the [Games Management Menu](https://github.com/finol-digital/Card-Game-Simulator/wiki/Games-Management) to select a different game.
 
 *Either way, it helps to first get familiar with the CGS Main Menu.*
