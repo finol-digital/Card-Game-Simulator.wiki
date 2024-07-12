@@ -29,10 +29,11 @@
 ## Card Viewer
 - **Cancel**: *Esc* - Hide the Card Viewer.
 - **Focus**: *\`* or *Tab* - Cycle previous/next properties in Card Viewer.
-- **New**: *e* - Move card.
-- **Load**: *r* - Rotate card.
-- **Save**: *t* - Toggle card rotation, aka Tap.
-- **Filter**: *f* - Flip card face.
+- **Sort**: *q* - Zoom on selected card.
+- **New**: *e* - Move selected card.
+- **Load**: *r* - Rotate selected card.
+- **Save**: *t* - Toggle selected card rotation, aka Tap.
+- **Filter**: *f* - Flip selected card face-up or face-down.
 - **Option**: *Delete* - Discard selected card.
 - **Submit**: *Enter* - Double-click on selected card.
 
