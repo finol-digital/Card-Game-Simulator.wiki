@@ -1,4 +1,4 @@
-You may configure/edit the following settings in the Global Settings Menu:
+You may configure/edit the following settings in the General Settings Menu:
 <img width="960" alt="Settings-wiki" src="https://user-images.githubusercontent.com/1088474/166485531-c5991dbd-9cd5-4ef9-b184-4674d4434d95.png">
 
 ## 1. Framerate
