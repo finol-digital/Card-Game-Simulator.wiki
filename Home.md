@@ -35,8 +35,8 @@ Explore cards for the selected card game. See [Cards Explorer](https://github.co
 ## 5. Games Management
 Select a card game, or click the currently selected card game to access the Games Management Menu. See [Games Management](https://github.com/finol-digital/Card-Game-Simulator/wiki/Games-Management).
 
-## 6. Global Settings
-Settings like Framerate, Resolution, Developer Mode, etc. See [Global Settings](https://github.com/finol-digital/Card-Game-Simulator/wiki/Global-Settings).
+## 6. General Settings
+Settings like Framerate, Resolution, Developer Mode, etc. See [General Settings](https://github.com/finol-digital/Card-Game-Simulator/wiki/General-Settings).
 
 ## 7. Quit
 The quit button is only available on Desktop (Windows/Mac/Linux) platforms, and it will be hidden on Mobile (Android/iOS) platforms.
