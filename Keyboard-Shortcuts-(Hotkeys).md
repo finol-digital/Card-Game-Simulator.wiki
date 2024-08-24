@@ -59,7 +59,8 @@
 - **New**: *e* - Brings up the Card Creation Menu.
 - **Load**: *r* - Deletes the selected card.
 - **Filter**: *f* - Brings up the Card Search/Filter Menu.
-- **Focus**: *\`* or *Tab* - Focuses keyboard to the card search input field.
+- **FocusBack**: *\`* or *\[* - Brings up the Games Management Menu.
+- **FocusNext**: *Tab* or *\]* - Focuses keyboard to the card search input field.
 
 ## Popup
 - **Cancel**: *Esc* - Cancel/Close.
