@@ -15,6 +15,7 @@
 ## Play Mode
 - **Cancel**: *Esc* - Back to Main Menu.
 - **Horizontal**: *left*, *right* - Rotate PlayMat 90 degrees.
+- **Vertical**: *down*, *up* - Hide/Show the Card Drawer.
 - **Page-Vertical/Horizontal**: ZXCV - Zoom/Rotate or Pan PlayMat.
 - **Sort**: *q* - Toggle Zoom/Rotate or Pan PlayMat.
 - **Option**: *Delete* - Toggle the Play Mode Menu.
@@ -23,8 +24,8 @@
 - **Load**: *r* - Create die.
 - **Filter**: *f* - Brings up the Card Search/Filter Menu.
 - **Save**: *t* - Create Token.
-- **FocusBack**: *\`* - Deal.
-- **FocusNext**: *Tab* - Draw.
+- **FocusBack**: *\`* - Deal X Cards.
+- **FocusNext**: *Tab* - Draw 1 Card.
 
 ## Card Viewer
 - **Cancel**: *Esc* - Hide the Card Viewer.
