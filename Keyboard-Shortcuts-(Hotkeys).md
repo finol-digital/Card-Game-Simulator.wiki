@@ -23,8 +23,8 @@
 - **Load**: *r* - Create die.
 - **Filter**: *f* - Brings up the Card Search/Filter Menu.
 - **Save**: *t* - Create Token.
-- **FocusNext**: *Tab* or *\]* - Show/Hide Hand.
-- **FocusBack**: *\`* - Draw.
+- **FocusBack**: *\`* - Deal.
+- **FocusNext**: *Tab* - Draw.
 
 ## Card Viewer
 - **Cancel**: *Esc* - Hide the Card Viewer.
