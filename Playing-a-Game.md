@@ -4,8 +4,9 @@ To play a game, you interact with cards, stacks, dice, and tokens as if they wer
 
 # Interacting with the Play Area
 
-TBD
+When you first start playing a game, CGS will prompt you with the Deck Load Menu:
+TODO
 
 # Playing Online / Multi-player
 
-TBD
+TODO
