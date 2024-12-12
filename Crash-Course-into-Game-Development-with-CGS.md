@@ -71,7 +71,7 @@ You can refer to a couple of examples: [https://drive.google.com/drive/folders/1
 Another option is to use GitHub, and you can refer to [more examples here](https://github.com/finol-digital/Card-Game-Simulator/tree/develop/docs/games).
 
 ### CGS Games Link
-After you have set up your CGS AutoUpdate Url, you can then upload your game to [the CGS Games website](https://cgs.games).
+After you have set up your CGS AutoUpdate Url, you can then [upload your game to the CGS Games website](https://cgs.games/upload).
 
 NOTE: CORS errors will prevent using an AutoUpdateUrl that do not have CORS set like `https://drive.google.com`, so the CGS games website provides an API proxy at `https://cgs.games/api/proxy` for this use case. For example, if your AutoUpdateUrl would be `https://drive.google.com/uc?export=download&id=15F161XnBSoJzaYjmSrV5zI8D3OlPxZsY`, you can instead use `https://cgs.games/api/proxy/drive.google.com/uc?export=download&id=15F161XnBSoJzaYjmSrV5zI8D3OlPxZsY`.
 
