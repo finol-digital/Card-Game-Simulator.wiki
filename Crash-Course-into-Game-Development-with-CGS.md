@@ -74,4 +74,4 @@ NOTE: CORS errors will prevent using an AutoUpdateUrl that do not have CORS set 
 # Conclusion
 That's all you need to know to get you started on Game Creation on CGS! 
 
-For more in-depth Game Development, see [the CGS Custom Card Game Spec](https://github.com/finol-digital/FinolDigital.Cgs.CardGameDef).
+For more in-depth Game Development, see [the CGS Custom Card Game Specification](https://github.com/finol-digital/FinolDigital.Cgs.CardGameDef).
