@@ -45,10 +45,6 @@ As a side note, the game you just created are all stored within the persistent g
 * Windows (Steam): C:\Users\\{user}\AppData\LocalLow\Finol Digital LLC\Card Game Simulator\games
 * Windows UWP (Microsoft Store): C:\Users\\{user}\AppData\Local\Packages\FinolDigitalLLC.CardGameSimulator_499qk536pdy94\LocalState\games
 
-You cannot yet Edit the parameters you set when Creating a game from within the application. You can however browse to the Game Folder on your machine and change them manually by overwriting the necessary files: "Cardback.png; Playmat.png". You can also change an individual Card Art by Browsing to the Sets/[Set:Name] directory and replacing the old image with the new one.
-
-To change the game name, card size and playmat size, we will have to work with the CardGameDef.json file, which we will do in a later tutorial.
-
 # Sharing your Game
 
 ## Manual Method
@@ -76,4 +72,6 @@ After you have set up your CGS AutoUpdate Url, you can then [upload your game to
 NOTE: CORS errors will prevent using an AutoUpdateUrl that do not have CORS set like `https://drive.google.com`, so the CGS games website provides an API proxy at `https://cgs.games/api/proxy` for this use case. For example, if your AutoUpdateUrl would be `https://drive.google.com/uc?export=download&id=15F161XnBSoJzaYjmSrV5zI8D3OlPxZsY`, you can instead use `https://cgs.games/api/proxy/drive.google.com/uc?export=download&id=15F161XnBSoJzaYjmSrV5zI8D3OlPxZsY`.
 
 # Conclusion
-That's all you need to know to get you started on Game Creation on CGS! For more in-depth Game Development, see [the CGS Custom Card Game Developer Docs](https://www.cardgamesimulator.com/custom.html).
+That's all you need to know to get you started on Game Creation on CGS! 
+
+For more in-depth Game Development, see [the CGS Custom Card Game Spec](https://github.com/finol-digital/FinolDigital.Cgs.CardGameDef).
