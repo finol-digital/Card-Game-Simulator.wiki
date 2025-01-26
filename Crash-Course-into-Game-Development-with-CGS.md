@@ -57,14 +57,12 @@ To help with this, it is possible to create shareable ZIP files with the [Games 
 ### CGS AutoUpdate Url
 If you are a software developer, you may know how to upload your game files to a web server. If you do, you may set the CGS AutoUpdate Url to point to the files you have uploaded.
 
-If you don't have access to a web server, one option is to use Google Drive:
-1. Create a shared folder in Google Drive which is accessible to the public
-1. Upload all the files from `{games-directory}/{your-game}` to that folder
-1. Edit the `{your-game}.json` in Google Drive by adding `"autoUpdateUrl": "<link-to-export>",` to it
+If you don't have access to a web server, the recommendation is to use GitHub:
+1. Create a new public repo for your game
+1. Commit all the files from `{games-directory}/{your-game}` to that repo
+1. Edit the `cgs.json` by updating the links
 
-You can refer to a couple of examples: [https://drive.google.com/drive/folders/1ohvGKogjJsWp5py0p_GQs1-jdpJGZSIg](https://drive.google.com/drive/folders/1ohvGKogjJsWp5py0p_GQs1-jdpJGZSIg)
-
-Another option is to use GitHub, and you can refer to [more examples here](https://github.com/finol-digital/Card-Game-Simulator/tree/develop/docs/games).
+Another alternative option is Google Drive. It is no longer recommended, but you can still see examples: [https://drive.google.com/drive/folders/1ohvGKogjJsWp5py0p_GQs1-jdpJGZSIg](https://drive.google.com/drive/folders/1ohvGKogjJsWp5py0p_GQs1-jdpJGZSIg)
 
 ### CGS Games Link
 After you have set up your CGS AutoUpdate Url, you can then [upload your game to the CGS Games website](https://cgs.games/upload).
