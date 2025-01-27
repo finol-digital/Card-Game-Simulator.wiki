@@ -62,6 +62,8 @@ If you don't have access to a web server, the recommendation is to use GitHub:
 1. Commit all the files from `{games-directory}/{your-game}` to that repo
 1. Edit the `cgs.json` by updating the links
 
+You can refer to the examples at [https://github.com/finol-digital/Card-Game-Simulator/tree/main/docs/games](https://github.com/finol-digital/Card-Game-Simulator/tree/main/docs/games)
+
 Another alternative option is Google Drive. It is no longer recommended, but you can still see examples: [https://drive.google.com/drive/folders/1ohvGKogjJsWp5py0p_GQs1-jdpJGZSIg](https://drive.google.com/drive/folders/1ohvGKogjJsWp5py0p_GQs1-jdpJGZSIg)
 
 ### CGS Games Link
@@ -72,4 +74,4 @@ NOTE: CORS errors will prevent using an AutoUpdateUrl that do not have CORS set 
 # Conclusion
 That's all you need to know to get you started on Game Creation on CGS! 
 
-For more in-depth Game Development, see [the CGS Custom Card Game Specification](https://github.com/finol-digital/FinolDigital.Cgs.CardGameDef).
+For more in-depth Game Development, see [the CGS Card Game Specification](https://github.com/finol-digital/FinolDigital.Cgs.CardGameDef).
