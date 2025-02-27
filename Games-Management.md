@@ -20,13 +20,13 @@ Browse [the CGS Games Website](https://cgs.games) to get access to other games.
 
 Import a custom card game by choosing either:
 
-A) Load from a ZIP File
+A) Load from a CGS ZIP File
 
 OR
 
 B) Download from a Web Url
 
-If you choose A), you will need to get [a zip file containing a custom card game](https://github.com/finol-digital/Card-Game-Simulator/wiki/Crash-Course-into-Game-Development-with-CGS#manual-method).
+If you choose A), you will need to get [a .cgszip file containing a custom card game](https://github.com/finol-digital/Card-Game-Simulator/wiki/Crash-Course-into-Game-Development-with-CGS#manual-method).
 
 If you choose B), the Download Menu appears:
 
@@ -57,7 +57,7 @@ Share a Deep Link to the currently selected card game, so that other people can 
 On Android and iOS, this will use the native sharing system.
 On PCs, this will copy the link to the clipboard.
 It is recommended to have first set the CGS AutoUpdate Url for the currently selected card game.
-If it has not been set, a zip file will be shared.
+If it has not been set, a CGS ZIP file will be shared.
 For details on the CGS AutoUpdate Url, see [Crash Course into Game Development with CGS](https://github.com/finol-digital/Card-Game-Simulator/wiki/Crash-Course-into-Game-Development-with-CGS).
 
 ## 4. Sync
