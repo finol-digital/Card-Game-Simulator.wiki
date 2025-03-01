@@ -50,7 +50,7 @@ As a side note, the game you just created are all stored within the persistent g
 ## Manual Method
 You can simply share your game by sending your game folder to a friend, and having them put it in their Games Directory. Please note that you will need to do this every time you update the game, add cards etc. This method is supposed to be used for quick playtesting purposes with a playtester, or to playtest it by yourself by playing the game on two different machines simultaneously.
 
-To help with this, it is possible to create shareable CGS ZIP files with the [Games Management Menu's Share functionality](https://github.com/finol-digital/Card-Game-Simulator/wiki/Games-Management#3-share). CGS will create a .cgszip file when you click the "Share" button for your game. You can then import this .cgszip file using the "Import" button.
+To help with this, it is possible to create shareable CGS ZIP files with the [Games Management Menu's Share functionality](https://github.com/finol-digital/Card-Game-Simulator/wiki/Games-Management#3-share). CGS will create a .cgszip file when you click the "Share" button for your game. If you are prompted to choose an application to open the .cgszip filw when you click the "Share" button, you can choose your web browser and use that to save the file to your Downloads folder. You can then share this file and import it into CGS on another machine using the "Import" button.
 
 ## Cloud Method
 
