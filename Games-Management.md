@@ -57,7 +57,7 @@ Share a Deep Link to the currently selected card game, so that other people can 
 On Android and iOS, this will use the native sharing system.
 On PCs, this will copy the link to the clipboard.
 It is recommended to have first set the CGS AutoUpdate Url for the currently selected card game.
-If the CGS AutoUpdate URl has not been set, a CGS ZIP file will be shared.
+If the CGS AutoUpdate URL has not been set, a CGS ZIP file will be shared.
 For details, see [Sharing Your Game on the Crash Course into Game Development with CGS](https://github.com/finol-digital/Card-Game-Simulator/wiki/Crash-Course-into-Game-Development-with-CGS#Sharing-Your-Game).
 
 ## 4. Sync
