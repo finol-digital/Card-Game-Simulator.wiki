@@ -1,8 +1,8 @@
 One of the main features of CGS is the Developer mode, which allows you to create or port your favorite Card Games and play them on CGS solo, or with friends thanks to the multiplayer features.
 
 # Enabling Developer Mode
-In the Global Settings Menu of CGS, check the 'Developer Mode' option:
-<img width="1200" alt="GlobalSettings-DeveloperMode" src="https://github.com/finol-digital/Card-Game-Simulator/assets/1088474/73234a05-dba7-4932-ad80-75085c33cc0b">
+In the General Settings Menu of CGS, check the 'Developer Mode' option:
+<img width="1200" alt="GeneralSettings-DeveloperMode" src="https://github.com/finol-digital/Card-Game-Simulator/assets/1088474/73234a05-dba7-4932-ad80-75085c33cc0b">
 
 It's as easy as that!
 
