@@ -62,7 +62,11 @@ If you don't have access to a web server, the recommendation is to use GitHub:
 1. Commit all the files from `{games-directory}/{your-game}` to that repo
 1. Edit the `cgs.json` by updating the links
 
-You can refer to the examples at [https://github.com/finol-digital/Card-Game-Simulator/tree/main/docs/games](https://github.com/finol-digital/Card-Game-Simulator/tree/main/docs/games)
+If you are new to GitHub, you can get started by creating a new account at [https://github.com/signup?source=login](https://github.com/signup?source=login).
+
+Once you have created an account, you can create the new repository at [https://github.com/new](https://github.com/new), giving it the name of your game and setting public access.
+
+For help with committing the files and editing the json, you can refer to the examples at [https://github.com/finol-digital/Card-Game-Simulator/tree/main/docs/games](https://github.com/finol-digital/Card-Game-Simulator/tree/main/docs/games).
 
 Another alternative option is Google Drive. It is no longer recommended, but you can still see examples: [https://drive.google.com/drive/folders/1ohvGKogjJsWp5py0p_GQs1-jdpJGZSIg](https://drive.google.com/drive/folders/1ohvGKogjJsWp5py0p_GQs1-jdpJGZSIg)
 
