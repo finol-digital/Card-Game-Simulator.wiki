@@ -66,6 +66,8 @@ If you are new to GitHub, you can get started by creating a new account at [http
 
 Once you have created an account, you can create the new repository at [https://github.com/new](https://github.com/new), giving it the name of your game and setting public access.
 
+You may find it useful to refer to a YouTube guide, and GitHub has provided an official beginner's guide: https://youtu.be/g2XjJhrGGg4?si=wis12AW3Ph4TU373
+
 For help with committing the files and editing the json, you can refer to the examples at [https://github.com/finol-digital/Card-Game-Simulator/tree/main/docs/games](https://github.com/finol-digital/Card-Game-Simulator/tree/main/docs/games).
 
 Another alternative option is Google Drive. It is no longer recommended, but you can still see examples: [https://drive.google.com/drive/folders/1ohvGKogjJsWp5py0p_GQs1-jdpJGZSIg](https://drive.google.com/drive/folders/1ohvGKogjJsWp5py0p_GQs1-jdpJGZSIg)
