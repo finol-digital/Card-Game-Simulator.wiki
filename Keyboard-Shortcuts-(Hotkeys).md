@@ -7,8 +7,8 @@
 - **New**: *e* or *k* - Single-player.
 - **Load**: *r* or *l* - Multi-player.
 - **Save**: *t* or *;* - Deck Editor.
-- **FocusBack**: *\`* or *\[* - Brings up the Games Management Menu.
-- **FocusNext**: *Tab* or *\]* - Cards Explorer.
+- **FocusBack**: *\`* or *\[* - Cards Explorer.
+- **FocusNext**: *Tab* or *\]* - Brings up the Games Management Menu.
 - **Option**: *Delete* or *Backspace* - Global Settings.
 - **Submit**: *Enter* - Click on selected button.
 
