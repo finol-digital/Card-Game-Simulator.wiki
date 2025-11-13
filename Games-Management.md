@@ -26,7 +26,7 @@ OR
 
 B) Download from a Web Url
 
-If you choose A), you will need to get [a .cgszip file containing a custom card game](https://github.com/finol-digital/Card-Game-Simulator/wiki/Crash-Course-into-Game-Development-with-CGS#manual-method).
+If you choose A), you will need to get [a .cgs.zip file containing a custom card game](https://github.com/finol-digital/Card-Game-Simulator/wiki/Crash-Course-into-Game-Development-with-CGS#manual-method).
 
 If you choose B), the Download Menu appears:
 
