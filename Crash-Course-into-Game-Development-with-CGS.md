@@ -54,6 +54,13 @@ To help with this, it is possible to create shareable CGS ZIP files with the [Ga
 
 ## Cloud Method
 
+### CGS Games Link
+To make it easier to publicly share your game, you can [upload your .cgs.zip file to the CGS Games website](https://cgs.games/upload).
+
+To update your game, simply delete the game by going to your games at `cgs.games/{your-username}` and clicking the red X button on the top-right of the game.
+
+Once users have gotten your game from the CGS Games website, they can sync to stay up-to-date with your game!
+
 ### CGS AutoUpdate Url
 If you are a software developer, you may know how to upload your game files to a web server. If you do, you may set the CGS AutoUpdate Url to point to the files you have uploaded.
 
@@ -71,9 +78,6 @@ You may find it useful to refer to a YouTube guide, and GitHub provides a beginn
 For help with committing the files and editing the json, you can refer to the examples at [https://github.com/finol-digital/Card-Game-Simulator/tree/main/docs/games](https://github.com/finol-digital/Card-Game-Simulator/tree/main/docs/games).
 
 Another alternative option is Google Drive. It is no longer recommended, but you can still see examples: [https://drive.google.com/drive/folders/1ohvGKogjJsWp5py0p_GQs1-jdpJGZSIg](https://drive.google.com/drive/folders/1ohvGKogjJsWp5py0p_GQs1-jdpJGZSIg)
-
-### CGS Games Link
-After you have set up your CGS AutoUpdate Url, you can then [upload your game to the CGS Games website](https://cgs.games/upload).
 
 # Conclusion
 That's all you need to know to get you started on Game Creation on CGS! 
