@@ -57,7 +57,7 @@ To help with this, it is possible to create shareable CGS ZIP files with the [Ga
 ### CGS Games Link
 To make it easier to publicly share your game, you can [upload your .cgs.zip file to the CGS Games website](https://cgs.games/upload).
 
-To update your game, simply delete the game by going to your games at `cgs.games/{your-username}` and clicking the red X button on the top-right of the game.
+To update your game, simply delete the game by going to your games at `cgs.games/{your-username}` and clicking the red X button on the top-right of the game, and then re-upload your .cgs.zip file.
 
 Once users have gotten your game from the CGS Games website, they can sync to stay up-to-date with your game!
 
