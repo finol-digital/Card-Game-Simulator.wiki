@@ -59,7 +59,7 @@ To make it easier to publicly share your game, you can [upload your .cgs.zip fil
 
 To update your game, simply delete the game by going to your games at `cgs.games/{your-username}` and clicking the red X button on the top-right of the game, and then re-upload your .cgs.zip file.
 
-Once users have gotten your game from the CGS Games website, they can sync to stay up-to-date with your game!
+Once players have gotten your game from the CGS Games website, they can sync to stay up-to-date with your game!
 
 ### CGS AutoUpdate Url
 If you are a software developer, you may know how to upload your game files to a web server. If you do, you may set the CGS AutoUpdate Url to point to the files you have uploaded.
