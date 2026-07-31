@@ -13,7 +13,7 @@ Then go back to the Main Menu and select the center card to open the Games Manag
 <img width="1172" alt="image" src="https://github.com/finol-digital/Card-Game-Simulator/assets/1088474/5c52879f-6ef9-4a39-9f87-8d191ba06783">
 
 Once you do, click on the "New" button of the Games Management Menu, which will take you to the Game Creation Menu:
-<img width="906" alt="image" src="https://user-images.githubusercontent.com/1845810/166446723-dc7f9eaf-b3a7-4cce-9679-962f20273a4b.png">
+<img width="2399" height="1598" alt="image" src="https://github.com/user-attachments/assets/4db4ab4e-01d8-44eb-9a01-ddb321113594" />
 
 While most of the items here are self-explanatory, we would still like to add some details:
 
