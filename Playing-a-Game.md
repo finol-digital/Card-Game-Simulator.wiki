@@ -7,16 +7,16 @@ To play a game, you interact with cards, stacks, dice, and counters as if they w
 ## Starting a Game
 
 1. **Select a Game** - From the main menu, browse available games and select your desired game
-2. **Choose Game Mode** - Click "Start Game" for single-player/local play or "Join Game" for online multiplayer
+2. **Choose Game Mode** - Click "Single-player" for single-player/local play or "Multi-player" for online multiplayer
 3. **Scene Transition** - CGS transitions from the MainMenu scene to the PlayMode scene
 4. **Initialize Play Area** - The game controller sets up the play area with proper sizing, card zones, and UI components
 
 ## Multiplayer Setup
 
-If you chose "Join Game", CGS will open the Lobby Menu where you can:
+If you chose "Multi-player", CGS will open the Lobby Menu where you can:
+- **Choose Connection Type** - Select between Internet (Unity Relay) or LAN (local area network) connections
 - **Host a Game** - Create a new session for others to join
 - **Join Existing Game** - Connect to an available session
-- **Choose Connection Type** - Select between LAN (local network) or Internet (Unity Relay) connections
 
 # Interacting with the Play Area
 
@@ -55,9 +55,9 @@ If start decks are not locally available, CGS will automatically:
 - **Play Menu** - In-game menu with settings and game options
 
 ### Camera Controls
-- **Zoom** - Use mouse scroll wheel or zoom controls to adjust view
-- **Pan** - Click and drag to move around the play area
-- **Rotation** - Rotate the play mat view (if supported by the game)
+- **Pan** - Click and drag with middle mouse button to move around the play area
+- **Rotation** - Click and drag with right mouse button to rotate the play mat area
+- **Zoom** - Use CTRL + mouse scroll wheel or zoom controls to adjust view
 
 ## Card Interactions
 
@@ -68,11 +68,11 @@ If start decks are not locally available, CGS will automatically:
 
 ### Card Actions Menu
 When a card is selected, you can access these actions:
+- **Move** - Move the card to the play area, hand, a card stack, or a card zone
 - **Rotate** - Rotate the card by the configured degrees (default: 90°)
 - **Tap** - Toggle between tapped and untapped orientations
 - **Flip** - Turn cards face up or face down
-- **Discard** - Remove the card from play
-- **Move** - (Coming soon) Advanced card positioning
+- **Delete** - Delete the card
 
 ### Card Viewing Modes
 The CardViewer provides three levels of detail:
@@ -141,16 +141,16 @@ Stacks display:
 
 ## Connection Methods
 
-### LAN (Local Area Network)
-- **Network Discovery** - CGS automatically finds games on your local network
-- **Direct IP** - Connect directly using the host's IP address
-- **No Internet Required** - Play locally without an internet connection
-
 ### Internet (Unity Relay)
 - **Unity Gaming Services** - Uses Unity's matchmaking infrastructure
 - **Lobby System** - Browse and join public lobbies or create private rooms
 - **Room Codes** - Share lobby codes with friends for private games
 - **Password Protection** - Optional passwords for private games (8-64 characters)
+
+### LAN (Local Area Network)
+- **Network Discovery** - CGS automatically finds games on your local network
+- **Direct IP** - Connect directly using the host's IP address
+- **No Internet Required** - Play locally without an internet connection
 
 ## Multiplayer Features
 
@@ -163,11 +163,6 @@ Stacks display:
 - **Scoreboard** - Shows all connected players, their points, and hand counts
 - **Name Editing** - Players can customize their display names
 - **Room Sharing** - Easy sharing of Room ID/IP for others to join
-
-### Game Controls
-- **Host Privileges** - Game host can restart games and manage the session
-- **Player Limits** - Supports up to 10 players per session
-- **Cross-Platform** - Play with others on different devices
 
 ## Lobby Menu Navigation
 
@@ -211,30 +206,8 @@ Press the game menu key to access:
 - **Card Search** - Find specific cards in your collection
 - **Create Objects** - Add dice, counters, and other game elements
 
-### Game Controls
-- **Restart** - Clear the play area and reload starting configuration
-- **Main Menu** - Return to game selection screen
-- **Quit** - Exit the application
-
 ### Settings and Preferences
 - **Auto-Stack Cards** - Toggle automatic card stacking
 - **Double-Click Behavior** - Configure what double-click does
 - **UI Display Options** - Adjust tooltips, previews, and visual feedback
 - **Default Zoom Levels** - Set preferred camera zoom
-
-## Tips and Best Practices
-
-### Performance
-- **Close Stack Viewers** - Press Escape to close stack viewers and focus on play area
-- **Manage UI Overlap** - Adjust settings for optimal viewing of multiple elements
-- **Use Keyboard Shortcuts** - Faster navigation using hotkeys
-
-### Multiplayer Etiquette
-- **Communicate** - Use chat or voice to coordinate with other players
-- **Respect Turns** - Wait for appropriate timing when taking actions
-- **Share Room Codes** - Provide Room ID/IP to friends for easy joining
-
-### Troubleshooting
-- **Connection Issues** - Check network settings and try alternative connection methods
-- **Missing Decks** - Ensure all players have the same game version and deck files
-- **Performance** - Reduce UI elements and close unnecessary viewers for better performance
