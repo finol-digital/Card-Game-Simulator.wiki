@@ -9,7 +9,7 @@ By default, CGS comes with 3 card games:
 
 The Standard Playing Cards is the first game that is selected by default, and you may likely be interested in:
 
-a) [Playing a Game](https://github.com/finol-digital/Card-Game-Simulator/wiki/Playing-a-Game) using the Standard Playing Cards.
+a) [How to play CGS](https://www.cardgamesimulator.com/how-to-play/) using the Standard Playing Cards.
 
 OR
 
@@ -21,10 +21,10 @@ b) Using the [Games Management Menu](https://github.com/finol-digital/Card-Game-
 <img width="1200" alt="MainMenu-wiki" src="https://user-images.githubusercontent.com/1088474/166180361-c80c9de8-21d4-44b2-b53b-72b678b6f7a0.png">
 
 ## 1. Single-player
-Start a single-player game. See [Playing a Game](https://github.com/finol-digital/Card-Game-Simulator/wiki/Playing-a-Game).
+Start a single-player game. See [How to play CGS](https://www.cardgamesimulator.com/how-to-play/).
 
 ## 2. Multi-player
-Join or host a multi-player game. See [Playing a Game](https://github.com/finol-digital/Card-Game-Simulator/wiki/Playing-a-Game).
+Join or host a multi-player game. See [How to play CGS](https://www.cardgamesimulator.com/how-to-play/).
 
 ## 3. Deck Editor
 Edit decks for the selected card game. See [Deck Editor](https://github.com/finol-digital/Card-Game-Simulator/wiki/Deck-Editor).
